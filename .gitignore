@@ -28,5 +28,5 @@ htmlcov/
 # Labs liberados gradualmente (remova/comente a linha para liberar na aula correspondente)
 # lab02_fundamentos/
 # lab03_unidade_mocks/
-lab04_integracao_sistema/
+# lab04_integracao_sistema/
 lab05_automacao_cicd/
